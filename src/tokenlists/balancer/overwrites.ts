@@ -1695,6 +1695,13 @@ export const overwrites: OverwritesForList = {
         coingeckoId: null,
       },
     },
+    '0x7e4408Ef7091260882483EE104A164b8f05AA594': {
+      logoURI:
+        'https://coin-images.coingecko.com/coins/images/55770/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png',
+      extensions: {
+        coingeckoId: null,
+      },
+    },
   },
   [Network.Plasma]: {
     '0x6eAf19b2FC24552925dB245F9Ff613157a7dbb4C': {

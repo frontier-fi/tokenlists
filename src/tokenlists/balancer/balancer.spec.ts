@@ -37,8 +37,8 @@ const CURATED_NETWORKS: Array<{
   {
     network: Network.Monad,
     file: 'monad.ts',
-    expectedTotal: 59,
-    expectedWrappers: 29,
+    expectedTotal: 60,
+    expectedWrappers: 30,
   },
 ]
 
