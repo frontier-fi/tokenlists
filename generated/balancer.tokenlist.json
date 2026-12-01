@@ -3,7 +3,7 @@
     "version": {
         "major": 1,
         "minor": 0,
-        "patch": 575
+        "patch": 576
     },
     "keywords": [
         "Frontier",
@@ -16,7 +16,7 @@
         "Token",
         "Swap"
     ],
-    "timestamp": "2026-11-27T04:07:24.603Z",
+    "timestamp": "2026-12-01T03:23:54.445Z",
     "tokens": [
         {
             "chainId": 1,
@@ -5915,6 +5915,17 @@
             "symbol": "CSUSDC",
             "decimals": 6,
             "logoURI": "https://raw.githubusercontent.com/frontier-fi/tokenlists/main/src/assets/images/tokens/0xe1bca19baa63894d374578320551633320436523.png",
+            "extensions": {
+                "coingeckoId": null
+            }
+        },
+        {
+            "chainId": 143,
+            "address": "0x7e4408Ef7091260882483EE104A164b8f05AA594",
+            "name": "EVK Vault ewNVDAx-1",
+            "symbol": "ewNVDAx-1",
+            "decimals": 18,
+            "logoURI": "https://coin-images.coingecko.com/coins/images/55770/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png",
             "extensions": {
                 "coingeckoId": null
             }
