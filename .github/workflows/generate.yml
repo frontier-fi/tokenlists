@@ -49,10 +49,9 @@ jobs:
         with:
           token: ${{ steps.app-token.outputs.token }}
           commit-message: 'chore: Update generated tokenlists'
-          committer: GitHub <noreply@github.com>
-          author:
-            ${{ github.actor }} <${{ github.actor }}@users.noreply.github.com>
-          signoff: false
+          # Commit via the GitHub API so the commit is signed and shows as Verified
+          # (required by branch protection). author/committer are ignored in this mode.
+          sign-commits: true
           branch: update-tokenlists
           delete-branch: true
           title: 'Update generated tokenlists'
