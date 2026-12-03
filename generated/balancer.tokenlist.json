@@ -3,7 +3,7 @@
     "version": {
         "major": 1,
         "minor": 0,
-        "patch": 576
+        "patch": 577
     },
     "keywords": [
         "Frontier",
@@ -16,7 +16,7 @@
         "Token",
         "Swap"
     ],
-    "timestamp": "2026-12-01T03:23:54.445Z",
+    "timestamp": "2026-12-03T19:59:25.513Z",
     "tokens": [
         {
             "chainId": 1,
@@ -5928,6 +5928,17 @@
             "logoURI": "https://coin-images.coingecko.com/coins/images/55770/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png",
             "extensions": {
                 "coingeckoId": null
+            }
+        },
+        {
+            "chainId": 143,
+            "address": "0xabec6AeAb037b77c09a2a99264F9C81a35B02649",
+            "name": "Wrapped Anthropic xStock",
+            "symbol": "wANTx",
+            "decimals": 18,
+            "logoURI": "https://coin-images.coingecko.com/coins/images/102180104/large/ANTx.png?1793861573",
+            "extensions": {
+                "coingeckoId": "anthropic-xstock"
             }
         },
         {
