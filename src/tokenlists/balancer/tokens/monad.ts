@@ -70,4 +70,7 @@ export default [
   // Euler / Clearstar Wrappers (ERC4626)
   '0xE1BcA19baA63894D374578320551633320436523', // CSUSDC
   '0x7e4408Ef7091260882483EE104A164b8f05AA594', // ewNVDAx-1
+
+  // xStocks Wrappers (ERC4626)
+  '0xabec6AeAb037b77c09a2a99264F9C81a35B02649', // wANTx
 ]

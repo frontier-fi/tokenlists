@@ -1702,6 +1702,11 @@ export const overwrites: OverwritesForList = {
         coingeckoId: null,
       },
     },
+    '0xabec6AeAb037b77c09a2a99264F9C81a35B02649': {
+      extensions: {
+        coingeckoId: 'anthropic-xstock',
+      },
+    },
   },
   [Network.Plasma]: {
     '0x6eAf19b2FC24552925dB245F9Ff613157a7dbb4C': {
